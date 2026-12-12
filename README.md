@@ -1,5 +1,9 @@
 # llm-pipeline
 
+> **Source snapshot** · [Active development and releases](https://github.com/RecursiveIntell/Libraries/tree/main/llm-pipeline) · [Report an issue](https://github.com/RecursiveIntell/Libraries/issues)
+>
+> This checkout preserves the 0.2.1 implementation. The workspace tracks the 0.3 line, including tool execution receipts and shared observation.
+
 A Rust library for composing provider-backed LLM payloads with explicit prompt rendering, typed extraction, defensive output parsing, streaming, transport retries, semantic retries, limits, events, and receipts-oriented metadata.
 
 The primary API is payload-oriented:
