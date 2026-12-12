@@ -1,4 +1,6 @@
 [package]
+# This snapshot is retained for reproducibility. Releases come from Libraries.
+publish = false
 name = "llm-pipeline"
 version = "0.2.1"
 edition = "2021"
